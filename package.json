@@ -1,0 +1,19 @@
+{
+  "name": "leek-wars",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "axios-cookiejar-support": "^6.0.4",
+    "dotenv": "^17.2.1",
+    "tough-cookie": "^5.1.2"
+  }
+}
